@@ -134,6 +134,7 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
               buttonLink={slice.primary.button_link}
               buttonText={slice.primary.button_text}
               className="hero-button mt-12"
+              disableNavigation
             />
           </div>
         </div>
